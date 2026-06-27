@@ -2,28 +2,28 @@ import RiskEstimator from './RiskEstimator'
 
 // ─── Affiliate products ───────────────────────────────────────────────────────
 // Replace each href with your actual Amazon Associates link.
-// Format: https://www.amazon.com/dp/ASIN/?tag=YOUR-TAG-20
+// Format: https://www.amazon.com/dp/ASIN/?tag=healthriskcal-20
 const PRODUCTS = [
   {
     icon: "🩺",
     title: "Home Blood Pressure Monitor",
     desc: "Knowing your systolic number is the single biggest unlock for this calculator — and for your actual heart health.",
     cta: "Shop on Amazon",
-    href: "https://www.amazon.com/s?k=blood+pressure+monitor+omron&tag=YOUR-TAG-20",
+    href: "https://www.amazon.com/s?k=blood+pressure+monitor+omron&tag=healthriskcal-20",
   },
   {
     icon: "⌚",
     title: "Fitness Tracker",
     desc: "Track daily activity, heart rate, and sleep — the inputs that move your risk score the most over time.",
     cta: "Shop on Amazon",
-    href: "https://www.amazon.com/s?k=fitness+tracker+heart+rate&tag=YOUR-TAG-20",
+    href: "https://www.amazon.com/s?k=fitness+tracker+heart+rate&tag=healthriskcal-20",
   },
   {
     icon: "⚖️",
     title: "Smart Scale with BMI",
     desc: "A Wi-Fi scale logs your BMI and body composition automatically so you can watch the risk number drop.",
     cta: "Shop on Amazon",
-    href: "https://www.amazon.com/s?k=smart+scale+bmi&tag=YOUR-TAG-20",
+    href: "https://www.amazon.com/s?k=smart+scale+bmi&tag=healthriskcal-20",
   },
 ]
 
